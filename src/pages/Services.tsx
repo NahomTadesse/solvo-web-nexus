@@ -10,46 +10,55 @@ const Services = () => {
       icon: Code,
       title: "Custom Software Development",
       description: "Full-stack solutions tailored to your unique business needs. We build scalable, maintainable applications using modern technologies like React, Node.js, Python, and more.",
+      slug: "custom-software-development"
     },
     {
       icon: Smartphone,
       title: "Web & Mobile Applications",
       description: "Cross-platform mobile apps and responsive web applications that deliver exceptional user experiences across all devices.",
+      slug: "web-mobile-applications"
     },
     {
       icon: Cloud,
       title: "Cloud & DevOps",
       description: "Cloud infrastructure setup, CI/CD pipelines, and automated deployment solutions on AWS, Azure, and Google Cloud Platform.",
+      slug: "cloud-devops"
     },
     {
       icon: Brain,
       title: "AI & Machine Learning",
       description: "Predictive analytics, automation, and intelligent systems powered by cutting-edge machine learning algorithms and AI technologies.",
+      slug: "ai-machine-learning"
     },
     {
       icon: Palette,
       title: "UI/UX Design",
       description: "User research, interface design, and prototyping that creates intuitive and engaging digital experiences.",
+      slug: "ui-ux-design"
     },
     {
       icon: TrendingUp,
       title: "Consulting & Digital Transformation",
       description: "Strategic technology consulting to modernize legacy systems and drive digital transformation initiatives.",
+      slug: "consulting-digital-transformation"
     },
     {
       icon: Zap,
       title: "Performance Optimization",
       description: "Application performance tuning, database optimization, and scalability improvements for high-traffic systems.",
+      slug: "performance-optimization"
     },
     {
       icon: Shield,
       title: "Security & Compliance",
       description: "Security audits, penetration testing, and compliance implementation for HIPAA, GDPR, and other regulations.",
+      slug: "security-compliance"
     },
     {
       icon: Database,
       title: "Data Engineering",
       description: "Big data solutions, ETL pipelines, and data warehouse implementations for actionable business insights.",
+      slug: "data-engineering"
     },
   ];
 

@@ -15,31 +15,37 @@ const Home = () => {
       icon: Code,
       title: "Custom Software Development",
       description: "Enterprise-grade applications built with cutting-edge technologies. Full-stack development from microservices architecture to complex integrations, designed to scale with your business.",
+      slug: "custom-software-development"
     },
     {
       icon: Smartphone,
       title: "Web & Mobile Applications",
       description: "Cross-platform mobile and progressive web apps that deliver seamless experiences. Native performance with unified codebases, optimized for iOS, Android, and web.",
+      slug: "web-mobile-applications"
     },
     {
       icon: Cloud,
       title: "Cloud & DevOps",
       description: "Cloud-native infrastructure on AWS, Azure, and GCP. Automated CI/CD pipelines, containerization, orchestration, and infrastructure as code for rapid, reliable deployments.",
+      slug: "cloud-devops"
     },
     {
       icon: Brain,
       title: "AI & Machine Learning",
       description: "Intelligent systems powered by machine learning, deep learning, and NLP. Predictive analytics, computer vision, recommendation engines, and process automation that drive data-driven decisions.",
+      slug: "ai-machine-learning"
     },
     {
       icon: Palette,
       title: "UI/UX Design",
       description: "User-centered design backed by research and testing. From wireframes to high-fidelity prototypes, we create interfaces that are beautiful, intuitive, and conversion-optimized.",
+      slug: "ui-ux-design"
     },
     {
       icon: TrendingUp,
       title: "Digital Transformation",
       description: "Strategic technology consulting to modernize legacy systems. We help enterprises embrace cloud, automate workflows, and implement cutting-edge solutions that future-proof their business.",
+      slug: "consulting-digital-transformation"
     },
   ];
 

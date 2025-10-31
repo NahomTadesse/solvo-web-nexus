@@ -7,6 +7,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Home from "./pages/Home";
 import Services from "./pages/Services";
+import ServiceDetail from "./pages/ServiceDetail";
 import Work from "./pages/Work";
 import CaseStudyDetail from "./pages/CaseStudyDetail";
 import Clients from "./pages/Clients";
@@ -29,6 +30,7 @@ const App = () => (
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/services" element={<Services />} />
+              <Route path="/services/:slug" element={<ServiceDetail />} />
               <Route path="/work" element={<Work />} />
               <Route path="/work/:id" element={<CaseStudyDetail />} />
               <Route path="/clients" element={<Clients />} />
