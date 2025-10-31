@@ -164,12 +164,12 @@ const Services = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up">
             <Link to="/contact">
-              <Button variant="outline" size="lg">
+              <Button size="lg" className="border-2 border-white/90 bg-transparent text-white hover:bg-white hover:text-primary shadow-sm hover:shadow-md backdrop-blur-sm">
                 Schedule a Consultation
               </Button>
             </Link>
             <Link to="/work">
-              <Button variant="secondary" size="lg">
+              <Button size="lg" className="bg-white text-primary hover:bg-white/90 shadow-md hover:shadow-lg font-bold">
                 View Our Work
               </Button>
             </Link>
@@ -321,12 +321,12 @@ const Services = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/contact">
-              <Button variant="outline" size="lg">
+              <Button size="lg" className="border-2 border-white/90 bg-transparent text-white hover:bg-white hover:text-primary shadow-sm hover:shadow-md backdrop-blur-sm">
                 Start Your Project <ArrowRight className="ml-2 w-4 h-4" />
               </Button>
             </Link>
             <Link to="/work">
-              <Button variant="secondary" size="lg">
+              <Button size="lg" className="bg-white text-primary hover:bg-white/90 shadow-md hover:shadow-lg font-bold">
                 View Case Studies
               </Button>
             </Link>

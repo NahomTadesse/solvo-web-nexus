@@ -314,11 +314,11 @@ const About = () => {
             the future of software. Work on exciting projects, learn from industry experts, and grow your career.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="outline" size="lg">
+            <Button size="lg" className="border-2 border-white/90 bg-transparent text-white hover:bg-white hover:text-primary shadow-sm hover:shadow-md backdrop-blur-sm">
               View Open Positions
             </Button>
             <Link to="/contact">
-              <Button variant="secondary" size="lg">
+              <Button size="lg" className="bg-white text-primary hover:bg-white/90 shadow-md hover:shadow-lg font-bold">
                 Get in Touch
               </Button>
             </Link>

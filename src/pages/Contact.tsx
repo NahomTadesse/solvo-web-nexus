@@ -140,7 +140,7 @@ const Contact = () => {
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div>
-                        <label htmlFor="name" className="block text-sm font-medium mb-2 text-foreground">
+              <label htmlFor="name" className="block text-sm font-semibold mb-2 text-foreground">
                           Full Name *
                         </label>
                         <Input

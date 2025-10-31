@@ -136,13 +136,9 @@ const Resources = () => {
             {categories.map((category) => (
               <Button
                 key={category}
-                variant={activeTab === category ? "default" : "outline"}
+                variant={activeTab === category ? "premium" : "outline"}
                 onClick={() => setActiveTab(category)}
-                className={
-                  activeTab === category
-                    ? "bg-accent hover:bg-accent/90 text-accent-foreground capitalize"
-                    : "capitalize"
-                }
+                className="capitalize"
               >
                 {category}
               </Button>
