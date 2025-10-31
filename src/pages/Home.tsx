@@ -109,7 +109,9 @@ const Home = () => {
         
         <div className="relative z-10 container mx-auto px-4 text-center animate-fade-in">
           <div className="mb-6">
-            
+            <span className="inline-block px-4 py-2 bg-accent/20 backdrop-blur-sm border border-accent/50 rounded-full text-accent-foreground text-sm font-semibold mb-4">
+              Enterprise Software Development
+            </span>
           </div>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight text-gray-200">
             Building the Future<br />of Software
