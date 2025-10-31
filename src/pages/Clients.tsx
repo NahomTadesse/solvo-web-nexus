@@ -68,13 +68,13 @@ const Clients = () => {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
+      <section className="py-20 bg-gradient-to-br from-primary via-primary-light to-accent/20 text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in">
             Our Clients
           </h1>
-          <p className="text-xl md:text-2xl text-primary-foreground/90 max-w-3xl mx-auto animate-fade-in-up">
-            Trusted by leading companies worldwide to deliver exceptional results
+          <p className="text-xl md:text-2xl text-primary-foreground/90 max-w-4xl mx-auto animate-fade-in-up leading-relaxed">
+            Trusted by industry leaders worldwide to deliver exceptional software solutions that drive business growth
           </p>
         </div>
       </section>

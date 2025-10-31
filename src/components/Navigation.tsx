@@ -56,7 +56,7 @@ const Navigation = () => {
               </Link>
             ))}
             <Link to="/contact">
-              <Button variant="default" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+              <Button variant="premium">
                 Get in Touch
               </Button>
             </Link>
@@ -88,7 +88,7 @@ const Navigation = () => {
                 </Link>
               ))}
               <Link to="/contact">
-                <Button variant="default" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">
+                <Button variant="premium" className="w-full">
                   Get in Touch
                 </Button>
               </Link>

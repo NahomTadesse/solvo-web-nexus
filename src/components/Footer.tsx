@@ -98,7 +98,7 @@ const Footer = () => {
                 placeholder="Your email"
                 className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/50"
               />
-              <Button variant="secondary" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+              <Button variant="premium" size="sm">
                 Subscribe
               </Button>
             </div>
