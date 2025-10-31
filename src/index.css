@@ -43,13 +43,21 @@ All colors MUST be HSL.
     --primary-light: 220 40% 20%;
     --accent-light: 195 100% 55%;
     --accent-dark: 195 100% 35%;
+    
+    /* Tech-focused gradients with depth */
     --gradient-primary: linear-gradient(135deg, hsl(220 60% 8%), hsl(220 50% 10%));
     --gradient-accent: linear-gradient(135deg, hsl(195 100% 45%), hsl(195 100% 55%));
-    --gradient-hero: linear-gradient(135deg, hsl(220 60% 8%) 0%, hsl(220 50% 10%) 50%, hsl(195 100% 15%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 60% 5%) 0%, hsl(220 55% 8%) 25%, hsl(220 50% 10%) 50%, hsl(195 100% 12%) 75%, hsl(195 100% 15%) 100%);
+    --gradient-tech: linear-gradient(135deg, hsl(220 60% 6%) 0%, hsl(220 50% 9%) 50%, hsl(195 80% 12%) 100%);
+    --gradient-overlay: linear-gradient(180deg, hsl(220 60% 5% / 0.95) 0%, hsl(220 50% 8% / 0.90) 100%);
+    
+    /* Enhanced shadows for depth */
     --shadow-sm: 0 2px 8px hsl(220 60% 8% / 0.08);
     --shadow-md: 0 4px 20px hsl(220 60% 8% / 0.15);
     --shadow-lg: 0 8px 40px hsl(220 60% 8% / 0.25);
-    --shadow-glow: 0 0 40px hsl(195 100% 45% / 0.15);
+    --shadow-glow: 0 0 40px hsl(195 100% 45% / 0.2);
+    --shadow-tech: 0 10px 50px hsl(195 100% 45% / 0.15);
+    
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 

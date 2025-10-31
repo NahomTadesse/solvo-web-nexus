@@ -31,32 +31,38 @@ const Navigation = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-md shadow-md" : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b ${
+        isScrolled 
+          ? "bg-background/98 backdrop-blur-lg shadow-lg border-border" 
+          : "bg-primary-dark/95 backdrop-blur-md border-primary-light/20"
       }`}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="text-2xl font-bold text-primary hover:text-accent transition-colors">
+          <Link to="/" className={`text-2xl font-bold transition-colors ${
+            isScrolled ? "text-foreground hover:text-accent" : "text-primary-foreground hover:text-accent"
+          }`}>
             TechFlow<span className="text-accent">.</span>
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-8">
+          {/* Desktop Navigation - Always Visible */}
+          <div className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium transition-colors hover:text-accent ${
-                  location.pathname === link.path ? "text-accent" : "text-foreground"
+                className={`text-sm font-semibold transition-all duration-300 hover:text-accent relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bottom-[-8px] after:left-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full ${
+                  location.pathname === link.path 
+                    ? "text-accent after:w-full" 
+                    : isScrolled ? "text-foreground" : "text-primary-foreground"
                 }`}
               >
                 {link.name}
               </Link>
             ))}
             <Link to="/contact">
-              <Button variant="premium">
+              <Button variant="premium" size="default">
                 Get in Touch
               </Button>
             </Link>
@@ -65,7 +71,9 @@ const Navigation = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-foreground hover:text-accent transition-colors"
+            className={`md:hidden p-2 transition-colors ${
+              isScrolled ? "text-foreground hover:text-accent" : "text-primary-foreground hover:text-accent"
+            }`}
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -74,14 +82,14 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="lg:hidden py-4 animate-fade-in">
+          <div className="md:hidden py-4 animate-fade-in border-t border-border/20">
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`text-sm font-medium transition-colors hover:text-accent py-2 ${
-                    location.pathname === link.path ? "text-accent" : "text-foreground"
+                  className={`text-sm font-semibold transition-colors hover:text-accent py-2 ${
+                    location.pathname === link.path ? "text-accent" : isScrolled ? "text-foreground" : "text-primary-foreground"
                   }`}
                 >
                   {link.name}

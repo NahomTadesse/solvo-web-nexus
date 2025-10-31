@@ -68,12 +68,18 @@ const Clients = () => {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-primary via-primary-light to-accent/20 text-primary-foreground">
-        <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in">
+      <section className="relative py-20 overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-primary-dark/98 via-primary/95 to-accent/25">
+          <div className="absolute inset-0 opacity-10" style={{
+            backgroundImage: `linear-gradient(hsl(195 100% 50% / 0.1) 1px, transparent 1px), linear-gradient(90deg, hsl(195 100% 50% / 0.1) 1px, transparent 1px)`,
+            backgroundSize: '50px 50px'
+          }} />
+        </div>
+        <div className="relative container mx-auto px-4 text-center">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in text-white">
             Our Clients
           </h1>
-          <p className="text-xl md:text-2xl text-primary-foreground/90 max-w-4xl mx-auto animate-fade-in-up leading-relaxed">
+          <p className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto animate-fade-in-up leading-relaxed">
             Trusted by industry leaders worldwide to deliver exceptional software solutions that drive business growth
           </p>
         </div>
