@@ -303,6 +303,540 @@ const ServiceDetail = () => {
         "Team training",
         "Ongoing support and optimization"
       ]
+    },
+    "ai-machine-learning": {
+      title: "AI & Machine Learning",
+      tagline: "Intelligent Systems That Learn and Adapt",
+      description: "Harness the power of artificial intelligence to automate processes, gain predictive insights, and create intelligent applications. From natural language processing to computer vision, we build AI solutions that deliver measurable business value.",
+      image: teamCollab,
+      features: [
+        {
+          icon: Zap,
+          title: "Custom AI Models",
+          description: "Train and deploy custom machine learning models tailored to your specific business needs and data."
+        },
+        {
+          icon: Users,
+          title: "MLOps & Automation",
+          description: "Automated model training, testing, and deployment pipelines for continuous improvement."
+        },
+        {
+          icon: TrendingUp,
+          title: "Predictive Analytics",
+          description: "Forecast trends, detect anomalies, and make data-driven decisions with advanced analytics."
+        },
+        {
+          icon: Award,
+          title: "Proven Accuracy",
+          description: "Our models consistently achieve 90%+ accuracy rates across various use cases and industries."
+        }
+      ],
+      process: [
+        {
+          phase: "Data Discovery",
+          duration: "1-2 Weeks",
+          activities: [
+            "Data availability and quality assessment",
+            "Problem definition and success metrics",
+            "Feasibility analysis and ROI estimation",
+            "Data collection and preparation strategy"
+          ]
+        },
+        {
+          phase: "Model Development",
+          duration: "4-8 Weeks",
+          activities: [
+            "Feature engineering and selection",
+            "Model training and validation",
+            "Hyperparameter tuning",
+            "Performance benchmarking"
+          ]
+        },
+        {
+          phase: "Integration",
+          duration: "2-4 Weeks",
+          activities: [
+            "API development for model serving",
+            "Integration with existing systems",
+            "Real-time inference setup",
+            "Monitoring and logging implementation"
+          ]
+        },
+        {
+          phase: "Optimization",
+          duration: "Ongoing",
+          activities: [
+            "Model performance monitoring",
+            "Continuous retraining with new data",
+            "A/B testing and experimentation",
+            "Feature updates and improvements"
+          ]
+        }
+      ],
+      technologies: {
+        "ML Frameworks": ["TensorFlow", "PyTorch", "Scikit-learn", "XGBoost"],
+        "AI Services": ["OpenAI", "Hugging Face", "Google AI", "AWS SageMaker"],
+        "Data Processing": ["Pandas", "NumPy", "Apache Spark", "Dask"],
+        "Deployment": ["MLflow", "Kubeflow", "Docker", "FastAPI"]
+      },
+      pricing: {
+        starting: "$35,000",
+        typical: "$70,000 - $300,000",
+        enterprise: "Custom Pricing"
+      },
+      deliverables: [
+        "Trained ML models and weights",
+        "Model API endpoints",
+        "Performance metrics and reports",
+        "Documentation and training materials",
+        "Model monitoring dashboard",
+        "6 months of model maintenance"
+      ]
+    },
+    "ui-ux-design": {
+      title: "UI/UX Design",
+      tagline: "Experiences That Delight and Convert",
+      description: "User-centered design that combines aesthetics with functionality. We create intuitive interfaces that not only look beautiful but drive engagement, retention, and conversion through research-backed design decisions.",
+      image: caseFintech,
+      features: [
+        {
+          icon: Users,
+          title: "User Research",
+          description: "In-depth user interviews, surveys, and usability testing to understand your audience's needs and pain points."
+        },
+        {
+          icon: Zap,
+          title: "Rapid Prototyping",
+          description: "Interactive prototypes that let you test and validate design concepts before development begins."
+        },
+        {
+          icon: TrendingUp,
+          title: "Conversion Focused",
+          description: "Data-driven design decisions optimized for engagement, retention, and conversion metrics."
+        },
+        {
+          icon: Award,
+          title: "Design Systems",
+          description: "Comprehensive design systems ensuring consistency across all products and platforms."
+        }
+      ],
+      process: [
+        {
+          phase: "Research",
+          duration: "1-2 Weeks",
+          activities: [
+            "User interviews and surveys",
+            "Competitive analysis",
+            "Persona development",
+            "User journey mapping"
+          ]
+        },
+        {
+          phase: "Information Architecture",
+          duration: "1 Week",
+          activities: [
+            "Content inventory and audit",
+            "Sitemap creation",
+            "User flow diagrams",
+            "Navigation structure design"
+          ]
+        },
+        {
+          phase: "Design & Prototyping",
+          duration: "3-6 Weeks",
+          activities: [
+            "Wireframing and low-fidelity mockups",
+            "Visual design and branding",
+            "High-fidelity UI design",
+            "Interactive prototypes"
+          ]
+        },
+        {
+          phase: "Testing & Iteration",
+          duration: "2-3 Weeks",
+          activities: [
+            "Usability testing sessions",
+            "A/B testing setup",
+            "Design refinements",
+            "Developer handoff and support"
+          ]
+        }
+      ],
+      technologies: {
+        "Design Tools": ["Figma", "Adobe XD", "Sketch", "InVision"],
+        "Prototyping": ["Framer", "ProtoPie", "Principle", "Origami"],
+        "Research": ["Hotjar", "Maze", "UserTesting", "Optimal Workshop"],
+        "Collaboration": ["Miro", "FigJam", "Notion", "Zeplin"]
+      },
+      pricing: {
+        starting: "$15,000",
+        typical: "$30,000 - $100,000",
+        enterprise: "Custom Pricing"
+      },
+      deliverables: [
+        "User research reports and personas",
+        "Wireframes and user flows",
+        "High-fidelity UI designs",
+        "Interactive prototypes",
+        "Design system and component library",
+        "Developer handoff documentation"
+      ]
+    },
+    "consulting-digital-transformation": {
+      title: "Consulting & Digital Transformation",
+      tagline: "Strategic Technology Leadership for Modern Business",
+      description: "Navigate complex technology decisions with confidence. Our consultants help you modernize legacy systems, adopt new technologies, and build a technology roadmap aligned with your business goals.",
+      image: teamCollab,
+      features: [
+        {
+          icon: Users,
+          title: "Expert Advisors",
+          description: "Senior architects and CTOs with decades of experience across industries and technologies."
+        },
+        {
+          icon: TrendingUp,
+          title: "Business Alignment",
+          description: "Technology strategies that directly support and accelerate your business objectives."
+        },
+        {
+          icon: Zap,
+          title: "Rapid Assessment",
+          description: "Quick but thorough evaluation of your current state and actionable transformation roadmap."
+        },
+        {
+          icon: Award,
+          title: "Implementation Support",
+          description: "We don't just advise—we can execute the transformation with our development teams."
+        }
+      ],
+      process: [
+        {
+          phase: "Current State Assessment",
+          duration: "1-2 Weeks",
+          activities: [
+            "Technology stack audit",
+            "Architecture review",
+            "Security and compliance assessment",
+            "Team capability evaluation"
+          ]
+        },
+        {
+          phase: "Strategy Development",
+          duration: "2-3 Weeks",
+          activities: [
+            "Business goals alignment",
+            "Technology recommendations",
+            "Roadmap creation",
+            "ROI and budget planning"
+          ]
+        },
+        {
+          phase: "Implementation Planning",
+          duration: "1-2 Weeks",
+          activities: [
+            "Detailed project plans",
+            "Risk mitigation strategies",
+            "Team structure recommendations",
+            "Vendor selection support"
+          ]
+        },
+        {
+          phase: "Execution Support",
+          duration: "Ongoing",
+          activities: [
+            "Regular check-ins and guidance",
+            "Issue resolution",
+            "Course corrections",
+            "Success measurement"
+          ]
+        }
+      ],
+      technologies: {
+        "Assessment": ["Architecture reviews", "Code audits", "Security scans", "Performance testing"],
+        "Strategy": ["Technology radar", "Cloud migration", "Microservices", "API strategy"],
+        "Implementation": ["Agile coaching", "DevOps setup", "Team training", "Vendor management"],
+        "Governance": ["Architecture guidelines", "Code standards", "Security policies", "Compliance"]
+      },
+      pricing: {
+        starting: "$10,000",
+        typical: "$25,000 - $150,000",
+        enterprise: "Custom Pricing"
+      },
+      deliverables: [
+        "Current state assessment report",
+        "Technology strategy document",
+        "Detailed transformation roadmap",
+        "Implementation plans",
+        "Architecture diagrams",
+        "Ongoing advisory support"
+      ]
+    },
+    "performance-optimization": {
+      title: "Performance Optimization",
+      tagline: "Lightning-Fast Applications That Scale",
+      description: "Slow applications lose users and revenue. We optimize every layer of your stack—from database queries to frontend rendering—to deliver blazing-fast experiences that keep users engaged.",
+      image: caseFintech,
+      features: [
+        {
+          icon: Zap,
+          title: "Speed Improvements",
+          description: "Achieve 2-10x faster load times through comprehensive optimization strategies."
+        },
+        {
+          icon: TrendingUp,
+          title: "Scalability",
+          description: "Handle 10x traffic spikes without performance degradation or infrastructure costs explosion."
+        },
+        {
+          icon: Users,
+          title: "Better UX",
+          description: "Improved performance directly translates to higher engagement, retention, and conversion rates."
+        },
+        {
+          icon: Award,
+          title: "Cost Reduction",
+          description: "Optimized systems often require 40-60% less infrastructure, reducing operational costs."
+        }
+      ],
+      process: [
+        {
+          phase: "Performance Audit",
+          duration: "1 Week",
+          activities: [
+            "Application profiling and benchmarking",
+            "Database query analysis",
+            "Frontend performance testing",
+            "Infrastructure capacity review"
+          ]
+        },
+        {
+          phase: "Optimization Planning",
+          duration: "1 Week",
+          activities: [
+            "Bottleneck identification",
+            "Prioritized optimization roadmap",
+            "Quick wins vs long-term improvements",
+            "Resource allocation planning"
+          ]
+        },
+        {
+          phase: "Implementation",
+          duration: "4-8 Weeks",
+          activities: [
+            "Code optimization",
+            "Database tuning and indexing",
+            "Caching implementation",
+            "CDN and asset optimization"
+          ]
+        },
+        {
+          phase: "Monitoring",
+          duration: "Ongoing",
+          activities: [
+            "Performance monitoring setup",
+            "Alerting configuration",
+            "Continuous optimization",
+            "Regular performance reviews"
+          ]
+        }
+      ],
+      technologies: {
+        "Frontend": ["Code splitting", "Lazy loading", "Image optimization", "CDN"],
+        "Backend": ["Query optimization", "Redis caching", "Load balancing", "Async processing"],
+        "Database": ["Indexing", "Partitioning", "Replication", "Query optimization"],
+        "Monitoring": ["New Relic", "DataDog", "Lighthouse", "WebPageTest"]
+      },
+      pricing: {
+        starting: "$12,000",
+        typical: "$25,000 - $80,000",
+        enterprise: "Custom Pricing"
+      },
+      deliverables: [
+        "Performance audit report",
+        "Optimization recommendations",
+        "Implemented optimizations",
+        "Before/after performance metrics",
+        "Monitoring dashboard",
+        "Performance maintenance guide"
+      ]
+    },
+    "security-compliance": {
+      title: "Security & Compliance",
+      tagline: "Enterprise-Grade Security for Your Digital Assets",
+      description: "Protect your business and users with comprehensive security audits, penetration testing, and compliance implementation. We help you meet HIPAA, GDPR, SOC 2, and other regulatory requirements.",
+      image: teamCollab,
+      features: [
+        {
+          icon: Award,
+          title: "Compliance Expertise",
+          description: "Deep knowledge of HIPAA, GDPR, SOC 2, PCI DSS, and other regulatory frameworks."
+        },
+        {
+          icon: Zap,
+          title: "Proactive Security",
+          description: "Regular penetration testing and security audits to identify vulnerabilities before attackers do."
+        },
+        {
+          icon: Users,
+          title: "Security Training",
+          description: "Comprehensive training for your team on security best practices and threat awareness."
+        },
+        {
+          icon: TrendingUp,
+          title: "Continuous Monitoring",
+          description: "24/7 security monitoring and incident response to protect against emerging threats."
+        }
+      ],
+      process: [
+        {
+          phase: "Security Assessment",
+          duration: "1-2 Weeks",
+          activities: [
+            "Vulnerability scanning",
+            "Penetration testing",
+            "Code security review",
+            "Compliance gap analysis"
+          ]
+        },
+        {
+          phase: "Remediation Planning",
+          duration: "1 Week",
+          activities: [
+            "Risk prioritization",
+            "Remediation roadmap",
+            "Compliance strategy",
+            "Resource planning"
+          ]
+        },
+        {
+          phase: "Implementation",
+          duration: "4-12 Weeks",
+          activities: [
+            "Security fixes and patches",
+            "Access control implementation",
+            "Encryption setup",
+            "Compliance documentation"
+          ]
+        },
+        {
+          phase: "Ongoing Security",
+          duration: "Ongoing",
+          activities: [
+            "Security monitoring",
+            "Regular audits",
+            "Incident response",
+            "Compliance maintenance"
+          ]
+        }
+      ],
+      technologies: {
+        "Security Tools": ["OWASP ZAP", "Burp Suite", "Nessus", "Qualys"],
+        "Compliance": ["HIPAA", "GDPR", "SOC 2", "PCI DSS"],
+        "Authentication": ["OAuth 2.0", "SAML", "Multi-factor auth", "JWT"],
+        "Encryption": ["TLS/SSL", "AES-256", "Key management", "Data masking"]
+      },
+      pricing: {
+        starting: "$15,000",
+        typical: "$30,000 - $150,000",
+        enterprise: "Custom Pricing"
+      },
+      deliverables: [
+        "Security audit report",
+        "Penetration test results",
+        "Remediation implementation",
+        "Compliance documentation",
+        "Security policies and procedures",
+        "Team training materials"
+      ]
+    },
+    "data-engineering": {
+      title: "Data Engineering",
+      tagline: "Transform Raw Data Into Business Intelligence",
+      description: "Build robust data pipelines, warehouses, and analytics platforms that turn massive volumes of data into actionable insights. From ETL to real-time streaming, we create data infrastructure that scales.",
+      image: caseFintech,
+      features: [
+        {
+          icon: Zap,
+          title: "Real-Time Processing",
+          description: "Stream processing pipelines that analyze data in milliseconds for immediate business insights."
+        },
+        {
+          icon: TrendingUp,
+          title: "Scalable Architecture",
+          description: "Data platforms that handle petabytes of data with consistent performance."
+        },
+        {
+          icon: Users,
+          title: "Self-Service Analytics",
+          description: "Empower your team with easy-to-use dashboards and reporting tools."
+        },
+        {
+          icon: Award,
+          title: "Data Quality",
+          description: "Automated data validation, cleaning, and quality monitoring for reliable insights."
+        }
+      ],
+      process: [
+        {
+          phase: "Data Strategy",
+          duration: "1-2 Weeks",
+          activities: [
+            "Data source identification",
+            "Use case definition",
+            "Architecture design",
+            "Technology selection"
+          ]
+        },
+        {
+          phase: "Pipeline Development",
+          duration: "4-8 Weeks",
+          activities: [
+            "ETL/ELT pipeline creation",
+            "Data warehouse setup",
+            "Data quality frameworks",
+            "Testing and validation"
+          ]
+        },
+        {
+          phase: "Analytics Setup",
+          duration: "2-4 Weeks",
+          activities: [
+            "Dashboard development",
+            "Report automation",
+            "Alert configuration",
+            "User training"
+          ]
+        },
+        {
+          phase: "Optimization",
+          duration: "Ongoing",
+          activities: [
+            "Performance tuning",
+            "Cost optimization",
+            "New data source integration",
+            "Feature enhancements"
+          ]
+        }
+      ],
+      technologies: {
+        "Data Warehouses": ["Snowflake", "BigQuery", "Redshift", "Databricks"],
+        "Processing": ["Apache Spark", "Airflow", "Kafka", "Flink"],
+        "Storage": ["S3", "Azure Data Lake", "GCS", "Delta Lake"],
+        "Visualization": ["Tableau", "Looker", "Power BI", "Metabase"]
+      },
+      pricing: {
+        starting: "$30,000",
+        typical: "$60,000 - $250,000",
+        enterprise: "Custom Pricing"
+      },
+      deliverables: [
+        "Data pipeline infrastructure",
+        "Data warehouse implementation",
+        "ETL/ELT processes",
+        "Analytics dashboards",
+        "Documentation and runbooks",
+        "Team training and support"
+      ]
     }
   };
 
